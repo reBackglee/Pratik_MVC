@@ -1,0 +1,8 @@
+C:\Users\pc\source\repos\Pratik_MVC\Pratik_MVC\obj\Debug\net8.0\rpswa.dswa.cache.json
+C:\Users\pc\source\repos\Pratik_MVC\Pratik_MVC\obj\Debug\net8.0\Pratik_MVC.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\pc\source\repos\Pratik_MVC\Pratik_MVC\obj\Debug\net8.0\Pratik_MVC.AssemblyInfoInputs.cache
+C:\Users\pc\source\repos\Pratik_MVC\Pratik_MVC\obj\Debug\net8.0\Pratik_MVC.AssemblyInfo.cs
+C:\Users\pc\source\repos\Pratik_MVC\Pratik_MVC\obj\Debug\net8.0\Pratik_MVC.csproj.CoreCompileInputs.cache
+C:\Users\pc\source\repos\Pratik_MVC\Pratik_MVC\obj\Debug\net8.0\Pratik_MVC.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\pc\source\repos\Pratik_MVC\Pratik_MVC\obj\Debug\net8.0\Pratik_MVC.RazorAssemblyInfo.cache
+C:\Users\pc\source\repos\Pratik_MVC\Pratik_MVC\obj\Debug\net8.0\Pratik_MVC.RazorAssemblyInfo.cs
